@@ -1,6 +1,9 @@
 
 # 01 — Pre-Engagement Gap Checklist
 
+
+[Home](../README.md) | [Next: Execution Red Flags](02-execution-red-flags.md)
+
 Most security assessment delivery issues do not begin during testing. They begin during scoping.
 
 This checklist is designed to identify gaps, assumptions, dependencies, and ambiguities before an engagement starts.
