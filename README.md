@@ -102,6 +102,6 @@ If you're preparing an RFP, reviewing a vendor proposal, estimating an engagemen
 
 Security Assessment Scope Sanity — Version 1.0, June 2026.
 
-[Read the original framework (PDF)](docs/Security Assessment Scope Sanity.pdf)
+[Read the original framework (PDF)](docs/Security%20Assessment%20Scope%20Sanity.pdf)
 
 © 2026 Rubab Fatima.
