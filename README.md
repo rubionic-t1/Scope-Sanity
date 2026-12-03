@@ -94,7 +94,7 @@ Scope Sanity is a collection of lessons from both sides of that work.
 
 ## Need a second opinion?
 
-If you're preparing an RFP, reviewing a vendor proposal, estimating an engagement, or dealing with a scope that no longer reflects reality, I provide independent security assessment advisory and review services.
+For independent reviews of security assessment scopes and vendor proposals, see my [Security Assessment Design Review](https://rubabfatima.gumroad.com/l/assessment-review).
 
 **The framework is free. Professional judgment is a service.**
 
