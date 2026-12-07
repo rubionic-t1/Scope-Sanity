@@ -107,7 +107,7 @@ Security Assessment Scope Sanity — Version 1.0, June 2026.
 
 ## License
 
-Scope Sanity™ is © 2026 Rubab Fatima.
+Scope Sanity™ — © 2026 Rubab Fatima.
 
 The framework and templates are licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
